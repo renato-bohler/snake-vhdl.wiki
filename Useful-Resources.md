@@ -1,0 +1,1 @@
+# Just a few useful resources we can use as a base for what we need to do for our project. It is forbidden for any group member to simply copy any of the code available in this page without having the comprehension behind the actual code itself or without it actually being of use to the project.
